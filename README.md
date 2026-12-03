@@ -25,7 +25,7 @@ a restaurant ERP on the Microsoft Store and a batch plant simulated end to end.
 
 Some projects are private: code available on request where possible.
 
-Tests, type checking and CI on every project.
+Tests, type checking and CI on every project built in my standard workflow.
 
 ### `$ cat stack.yml`
 
