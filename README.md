@@ -1,6 +1,12 @@
-### Hi, I'm arni91 👋
+### Hi, I'm Arni 👋
 
-Industrial engineer · industrial automation and IT/OT integration (PLC, SCADA, MES, ERP, WCS/WMS). Currently studying a Master's in Computer Engineering.
+I'm an industrial engineer working on IT/OT integration and project management.
+For more than ten years I've worked in chemical, GMP pharma and intralogistics plants, connecting control systems with the software that runs the business around them.
+Today I'm also doing a Master's in Computer Engineering and building my own software.
+
+- 🏭 I design control systems (PLC, SCADA, DCS) and integrate them with MES, WCS and WMS, GMP validation included.
+- 🛠️ I'm building NyuERP, a management app for restaurants on the Microsoft Store, and NyuPlant, a batch plant simulated from control to ERP.
+- 🎓 I'm learning AWS, Docker, Linux and Kubernetes alongside the Master's.
 
 #### Projects
 
@@ -15,8 +21,13 @@ Industrial engineer · industrial automation and IT/OT integration (PLC, SCADA, 
 
 Some projects are private: code available on request where possible.
 
-Tests, type checking and CI on every project.
+Projects built with my current workflow have tests, type checking and CI.
 
-#### Learning
+#### Stack
 
-Courses and exercises (Ironhack web development bootcamp, AI-assisted development with Spec-Driven Development): [arni91-curso-dev](https://github.com/arni91-curso-dev).
+**Plant floor:** PLC, SCADA, DCS · MES, WCS, WMS · ISA-88 / ISA-95 · OPC UA, Modbus TCP, MQTT\
+**Software:** Python (FastAPI, pytest), SQL (SQLite, PostgreSQL), React + TypeScript, Git and GitHub Actions
+
+#### Contact
+
+[LinkedIn](https://www.linkedin.com/in/arnaumari/) · courses and exercises in [arni91-curso-dev](https://github.com/arni91-curso-dev)
