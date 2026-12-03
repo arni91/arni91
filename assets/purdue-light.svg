@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-labelledby="t">
+<!-- Portada arni91: mimic estático de los niveles ISA-95 0-4 (oscuro: ámbar; claro: grises ISA-101). -->
+<title id="t">Purdue / ISA-95 levels 0 to 4 and my work at each: plants (L0), PLC and DCS (L1), SCADA (L2), MES, WCS and WMS integration (L3), own software (L4); project management and GMP validation across levels</title>
+<defs></defs>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:16px;white-space:pre}
+.hi{fill:#121311}.dim{fill:#575853}.sm{font-size:13px}.it{font-size:14px;font-weight:700}.xs{font-size:12px}
+</style>
+<rect width="880" height="470" fill="#C9CAC6"/>
+<rect width="880" height="30" fill="#B5B6B1"/>
+<text x="16" y="20" class="dim sm">plant-floor / overview: ISA-95 levels</text>
+<rect x="182.0" y="50" width="380" height="56" fill="#E4E5E1" stroke="#9C9D98"/>
+<text x="196.0" y="72" class="dim sm">L4  business planning &amp; logistics (ERP)</text>
+<text x="196.0" y="94" class="hi it">Python, SQL, React + TypeScript</text>
+<line x1="372" y1="106" x2="372" y2="132" stroke="#7D7E79" stroke-width="2"/>
+<text x="384" y="124.0" class="dim sm">ISA-95</text>
+<rect x="146.0" y="132" width="452" height="56" fill="#E4E5E1" stroke="#9C9D98"/>
+<text x="160.0" y="154" class="dim sm">L3  manufacturing operations</text>
+<text x="160.0" y="176" class="hi it">integration with MES, WCS and WMS; ISA-88</text>
+<line x1="372" y1="188" x2="372" y2="214" stroke="#7D7E79" stroke-width="2"/>
+<text x="384" y="206.0" class="dim sm">OPC UA, MQTT</text>
+<rect x="110.0" y="214" width="524" height="56" fill="#E4E5E1" stroke="#9C9D98"/>
+<text x="124.0" y="236" class="dim sm">L2  supervisory control</text>
+<text x="124.0" y="258" class="hi it">SCADA: control system architecture and design</text>
+<line x1="372" y1="270" x2="372" y2="296" stroke="#7D7E79" stroke-width="2"/>
+<text x="384" y="288.0" class="dim sm">Modbus TCP</text>
+<rect x="74.0" y="296" width="596" height="56" fill="#E4E5E1" stroke="#9C9D98"/>
+<text x="88.0" y="318" class="dim sm">L1  basic control</text>
+<text x="88.0" y="340" class="hi it">PLC, DCS: control system architecture and design</text>
+<line x1="372" y1="352" x2="372" y2="378" stroke="#7D7E79" stroke-width="2"/>
+<rect x="38.0" y="378" width="668" height="56" fill="#E4E5E1" stroke="#9C9D98"/>
+<text x="52.0" y="400" class="dim sm">L0  physical process</text>
+<text x="52.0" y="422" class="hi it">10+ years in chemical, pharma and automated intralogistics plants</text>
+<rect x="730" y="50" width="54" height="384" fill="#E4E5E1" stroke="#9C9D98"/><text x="752" y="420" class="hi it" transform="rotate(-90 752 420)">industrial project management</text><text x="768" y="420" class="dim xs" transform="rotate(-90 768 420)">electrical &amp; control, HVAC, process utilities</text>
+<rect x="802" y="132" width="54" height="302" fill="#E4E5E1" stroke="#9C9D98"/><text x="824" y="420" class="hi it" transform="rotate(-90 824 420)">GMP validation</text><text x="840" y="420" class="dim xs" transform="rotate(-90 840 420)">URS, FAT/SAT, IQ/OQ</text>
+<rect y="440" width="880" height="30" fill="#B5B6B1"/>
+<text x="16" y="460" class="dim sm">boxes: my work at each level    bars: work that spans levels</text>
+</svg>
