@@ -7,9 +7,10 @@ Industrial engineer · industrial automation and IT/OT integration (PLC, SCADA, 
 <!-- projects:start -->
 | Project | What it does | Stack |
 |---|---|---|
-| **NyuERP** *(private)* | Modular management app for restaurants and food workshops, distributed through the Microsoft Store. First module: reads receipts and invoices with OCR and an AI model that run on the PC itself (no cloud), with human review, archiving, spending dashboards and quarterly VAT for the accountant | Python · FastAPI · SQLite · llama.cpp · React + TypeScript |
-| [**PanelDiario**](https://github.com/arni91/PanelDiario) | Windows desktop widget: weather and alerts, calendar, local events, markets, electricity and fuel prices, air quality, sports (including F1 and MotoGP) and news from 66 sources in one panel | Python · pywebview · HTML/CSS/JS |
-| **SimTimeInd** *(private)* | 2D simulator of a parcel induction conveyor with operator stations, time scrubbing and production KPIs | Python · Tkinter |
+| **NyuERP** *(private)* | Modular management app for restaurants and food workshops, on the Microsoft Store. First module: receipts and invoices read with on-device OCR and AI, review, archiving, dashboards and VAT. | Python · FastAPI · SQLite · llama.cpp · React · TypeScript |
+| **NyuPlant** *(private)* | Simulated small batch chemical plant with every layer of a real one, from distributed control to ERP, on free software only. Each layer is a separate process behind OPC UA, MQTT, BatchML and B2MML. | Python |
+| [**PanelDiario**](https://github.com/arni91/PanelDiario) | Windows desktop widget: weather and alerts, calendar, local events, markets, electricity and fuel prices, air quality, sports (incl. F1 and MotoGP) and news from 66 sources in one panel. | Python · pywebview · HTML · CSS · JavaScript |
+| **SimTimeInd** *(private)* | 2D simulator of a conveyor line fed by operator stations, with timeline scrubbing and production KPIs | Python · Tkinter |
 <!-- projects:end -->
 
 Some projects are private: code available on request where possible.
