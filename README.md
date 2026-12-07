@@ -10,7 +10,6 @@ Industrial engineer · industrial automation and IT/OT integration (PLC, SCADA, 
 | **NyuERP** *(private)* · [Showcase](https://github.com/arni91/NyuERP-showcase) | Modular management app for restaurants and food workshops, on the Microsoft Store. First module: receipts and invoices read with on-device OCR and AI, review, archiving, dashboards and VAT. | Python · FastAPI · SQLite · llama.cpp · React · TypeScript |
 | **NyuPlant** *(private)* · [Showcase](https://github.com/arni91/NyuPlant-showcase) | Batch chemical plant simulated like a real one: URS, P&ID from draw.io or DXF, tag lists, DEXPI 2.0.1, I/O signal list, process model; control, ISA-88 batch, SCADA, MES and ERP next, on free software. | Python · lxml · draw.io · DEXPI · DXF · ezdxf · openpyxl |
 | [**PanelDiario**](https://github.com/arni91/PanelDiario) · [Download](https://github.com/arni91/PanelDiario/releases/latest) | Windows desktop widget: weather and alerts, calendar, local events, markets, electricity and fuel prices, air quality, sports (incl. F1 and MotoGP) and news from a catalogue of 72 outlets in one panel. | Python · pywebview · pystray · HTML · CSS · JavaScript |
-| **SimTimeInd** *(private)* | 2D simulator of a conveyor line fed by operator stations, with timeline scrubbing and production KPIs | Python · Tkinter |
 <!-- projects:end -->
 
 Some projects are private: code available on request where possible.
