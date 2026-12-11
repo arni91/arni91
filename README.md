@@ -1,6 +1,6 @@
 ### Hi, I'm Arni 👋
 
-Industrial engineer · industrial automation and IT/OT integration (PLC, SCADA, MES, ERP, WCS/WMS). Currently studying a Master's in Computer Engineering.
+Industrial engineer · industrial automation and IT/OT integration . Currently studying a Master's in Computer Engineering.
 
 #### Projects
 
