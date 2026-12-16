@@ -2,5 +2,3 @@
 
 <h3>Nyu</h3>
 <p>Nyu is the company where that work becomes products. <a href="https://github.com/arni91/NyuERP-showcase">NyuERP™</a> lets restaurants check supplier invoices against the original without sending documents to the cloud. <a href="https://github.com/arni91/NyuPlant-showcase">NyuPlant™</a> is a simulated batch plant for testing control systems before they touch real equipment.</p>
-
-<p>Alongside Nyu I'm building Cometa, a weekly crossword in Catalan, Spanish and English.</p>
