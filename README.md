@@ -1,18 +1,6 @@
-### Hi, I'm Arni 👋
+<p>For ten years my job has been getting factory equipment and business software to agree on what is really happening on the line. These days I write more of that software myself, and I like building tools that I end up using every day.</p>
 
-Industrial engineer · industrial automation and IT/OT integration . Currently studying a Master's in Computer Engineering.
+<h3>Nyu</h3>
+<p>Nyu is the company where that work becomes products. <a href="https://github.com/arni91/NyuERP-showcase">NyuERP™</a> lets restaurants check supplier invoices against the original without sending documents to the cloud. <a href="https://github.com/arni91/NyuPlant-showcase">NyuPlant™</a> is a simulated batch plant for testing control systems before they touch real equipment.</p>
 
-#### Projects
-
-<!-- projects:start -->
-| Project | What it does | Stack |
-|---|---|---|
-| **Cometa** *(private)* | Logic puzzles and pastimes in Catalan, Spanish and English, phone first. A weekly crossword as an installable web app comes first. | Python |
-| **NyuERP** *(private)* · [Showcase](https://github.com/arni91/NyuERP-showcase) | Modular management app for restaurants and food workshops, on the Microsoft Store. First module: receipts and invoices read with on-device OCR and AI, review, archiving, dashboards and VAT. | Python · FastAPI · SQLite · llama.cpp · React · TypeScript |
-| **NyuPlant** *(private)* · [Showcase](https://github.com/arni91/NyuPlant-showcase) | NyuPlant™, a batch chemical plant simulated like a real one: URS, draw.io/DXF P&ID, tag lists, DEXPI 2.0.1, I/O list, OPC UA process model; control, batch, SCADA, MES, ERP next, on free software. | Python · OPC UA · lxml · draw.io · DEXPI · DXF · ezdxf · openpyxl · asyncua |
-| [**PanelDiario**](https://github.com/arni91/PanelDiario) · [Download](https://github.com/arni91/PanelDiario/releases/latest) | Windows desktop widget: weather and alerts, calendar, local events, markets, electricity and fuel prices, air quality, sports (incl. F1 and MotoGP) and news from a catalogue of 106 outlets in one panel. | Python · pywebview · pystray · HTML · CSS · JavaScript |
-<!-- projects:end -->
-
-Some projects are private: code available on request where possible.
-
-[LinkedIn](https://www.linkedin.com/in/arnaumari/) · courses and exercises in [arni91-curso-dev](https://github.com/arni91-curso-dev)
+<p>Outside Nyu I keep <a href="https://github.com/arni91/PanelDiario">PanelDiario</a>, the desktop panel I open every morning, and I'm building Cometa, a weekly crossword in Catalan, Spanish and English.</p>
