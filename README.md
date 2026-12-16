@@ -1,4 +1,5 @@
-<p>For ten years my job has been getting factory equipment and business software to agree on what is really happening on the line. These days I write more of that software myself.</p>
+<h3>Hi, I'm Arni</h3>
 
-<h3>Nyu</h3>
-<p>Nyu is the company where that work becomes products. <a href="https://github.com/arni91/NyuERP-showcase">NyuERP™</a> lets restaurants check supplier invoices against the original without sending documents to the cloud. <a href="https://github.com/arni91/NyuPlant-showcase">NyuPlant™</a> is a simulated batch plant for testing control systems before they touch real equipment.</p>
+<p>I've spent the last ten years in industrial automation, the place where factory machines and office software have to agree on what is going on. I've worked it from the engineering side and from the project side, which mostly taught me to listen to both.</p>
+
+<p>I'm happiest when a messy problem turns into something that just works. If you'd like to talk factories or software, say hi.</p>
